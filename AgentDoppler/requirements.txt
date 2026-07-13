@@ -1,0 +1,12 @@
+flask
+flask-sqlalchemy
+flask-bcrypt
+pymysql
+python-dotenv
+yfinance
+pandas
+numpy
+torch
+scikit-learn
+matplotlib
+gunicorn
